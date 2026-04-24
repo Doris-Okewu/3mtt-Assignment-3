@@ -79,9 +79,11 @@ body {
 .header-text {
   font-family: "Space Grotesk", sans-serif;
   font-size: 5rem;
-  font-weight: bolder;
+  font-weight: 700;
   line-height: 0.9;
-  margin: 15px 0px;
+  margin: 30px 0px;
+  -webkit-text-stroke: 1px black;
+
 }
 
 .action-btns {
