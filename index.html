@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <title>3mtt Assignment 3</title>
+</head>
+<body>
+
+  <!--Navigation section-->
+  <header>
+    <nav class="nav-items">
+
+      <ul class="first-ul ul">
+        <h2 class="logo">DEE</h2>
+        <li>Personal</li>
+        <li>Business</li>
+        <li>Platform</li>
+      </ul>
+
+      <button class="hamburger" onclick="toggleMenu()">☰</button>
+
+      <ul class="second-ul ul" id="navLinks">
+        <li><select class="force-style"><option>Feature</option></select></li>
+        <li>Pricing</li>
+        <li>Help</li>
+        <li><select class="force-style"><option>EN</option></select></li>
+        <li>Log in</li>
+        <button class="ul-btn force-style">Register</button>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!--Hero section-->
+  <main>
+    <div class="header-context">
+      <div class="store-rating">
+        <div class="rating">
+          <img src="./asset/app-store.svg" class="app-icon">
+          <p>4.8 on App Store 152k reviews</p>
+        </div>
+        <div class="rating">
+          <img src="./asset/google-play.svg">
+          <p>4.8 on Google Play 1.3M reviews</p>
+        </div>
+      </div>
+      <h1 class="header-text">CONNECT YOUR <br> MONEY WORLDWIDE</h1>
+      <p>Pay and get paid globally. Move money where it matters: from paying your morgage in Euros to sending rupees overseas. Fast, simple and secure.</p>
+      <div class="action-btns">
+        <button class="hero-btn">Send money now</button>
+        <a href="#" class="hero-link">How our transfers work</a>
+      </div>
+    </div>
+
+    <div class="video-container">
+      <video src="./asset/video.mp4" autoplay loop muted class="video">Your browser does not support this video</video>
+      <div class="overlay-text">
+        <div class="flag-sent">
+          <img src="./asset/united states of america.png" class="flag-icon">
+          <h3>Sent</h3>
+        </div>
+        <h3>1,100.00 USD</h3>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <img src="./asset/people-outline.svg">
+      <h4>Trusted by millions</h4>
+      <p>Millions of customers globally move around 14 billion USD each month</p>
+    </div>
+    <div class="footer-content">
+      <img src="./asset/home-outline.svg">
+      <h4>Regulated</h4>
+      <p>All funds are deposited with banks like <b>JPMorgan Chase Bank</b> in the US</p>
+    </div>
+    <div class="footer-content">
+      <img src="./asset/headset-outline.svg">
+      <h4>24/7 customer support</h4>
+      <p>Get help from thousands of specialists anytime, over email, phone and chat</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+
+</body>
+</html>
